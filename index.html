@@ -77,6 +77,12 @@
   .names li > a:hover, .names li > a:focus-visible { color: var(--brand, var(--accent)); box-shadow: 0 0 0 1px var(--brand, var(--accent)) inset; outline: none; }
   .sub { font-size: 14px; color: var(--dim); margin: 0 0 12px; }
 
+  .team { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 8px; }
+  .member { text-align: center; }
+  .member img { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; display: block; margin: 0 auto 16px; border: 1px solid var(--line); }
+  .member h3 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 22px; margin: 0 0 4px; }
+  .member p { font-size: 13px; color: var(--dim); margin: 0; }
+  @media (max-width: 720px) { .team { grid-template-columns: repeat(2, 1fr); gap: 28px; } }
   .founder { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 4px; padding: 44px; }
   .founder h3 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 34px; margin: 0 0 4px; }
   .role { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 18px; }
@@ -156,11 +162,11 @@
     </ul>
     <p class="sub">Also backed</p>
     <ul class="names">
-      <li><a href="https://polygon.technology" target="_blank" rel="noopener noreferrer" style="--brand:#9A5CFF">Polygon</a></li><li><a href="https://www.radixdlt.com" target="_blank" rel="noopener noreferrer" style="--brand:#00C389">Radix</a></li><li><a href="https://aleph.im" target="_blank" rel="noopener noreferrer" style="--brand:#3D7BFF">Aleph.im</a></li><li><a href="https://hypersign.id" target="_blank" rel="noopener noreferrer">Hypersign</a></li><li><a href="https://www.meter.io" target="_blank" rel="noopener noreferrer">Meter</a></li><li><a href="https://www.sigmadex.org" target="_blank" rel="noopener noreferrer">Sigmadex</a></li><li><a href="https://galaxyfightclub.com" target="_blank" rel="noopener noreferrer">Galaxy Fight Club</a></li><li><a href="https://bullieverse.com" target="_blank" rel="noopener noreferrer">Bullieverse</a></li><li><span>Ethermon</span></li><li><span>Spark World</span></li><li><span>Hashtag</span></li><li><span>CoinBurp</span></li><li><span>Memoverse</span></li>
+      <li><a href="https://polygon.technology" target="_blank" rel="noopener noreferrer" style="--brand:#9A5CFF">Polygon</a></li><li><a href="https://www.radixdlt.com" target="_blank" rel="noopener noreferrer" style="--brand:#00C389">Radix</a></li><li><a href="https://aleph.im" target="_blank" rel="noopener noreferrer" style="--brand:#3D7BFF">Aleph.im</a></li><li><a href="https://hypersign.id" target="_blank" rel="noopener noreferrer">Hypersign</a></li><li><a href="https://www.meter.io" target="_blank" rel="noopener noreferrer">Meter</a></li><li><a href="https://www.sigmadex.org" target="_blank" rel="noopener noreferrer">Sigmadex</a></li><li><a href="https://galaxyfightclub.com" target="_blank" rel="noopener noreferrer">Galaxy Fight Club</a></li><li><a href="https://bullieverse.com" target="_blank" rel="noopener noreferrer">Bullieverse</a></li><li><a href="https://ethermon.io" target="_blank" rel="noopener noreferrer">Ethermon</a></li>
     </ul>
     <p class="sub">Co-invested alongside</p>
     <ul class="names">
-      <li><a href="https://www.animocabrands.com" target="_blank" rel="noopener noreferrer">Animoca Brands</a></li><li><a href="https://www.binance.com" target="_blank" rel="noopener noreferrer" style="--brand:#F0B90B">Binance Ventures</a></li><li><a href="https://www.okx.com" target="_blank" rel="noopener noreferrer">OKX Ventures</a></li><li><a href="https://www.sequoiacap.com" target="_blank" rel="noopener noreferrer">Sequoia</a></li><li><a href="https://dfg.group" target="_blank" rel="noopener noreferrer">DFG</a></li><li><span>TCG Group</span></li><li><a href="https://mechanism.capital" target="_blank" rel="noopener noreferrer">Mechanism Capital</a></li><li><a href="https://www.dragonfly.xyz" target="_blank" rel="noopener noreferrer">Dragonfly Capital</a></li>
+      <li><a href="https://www.animocabrands.com" target="_blank" rel="noopener noreferrer">Animoca Brands</a></li><li><a href="https://www.yzilabs.com" target="_blank" rel="noopener noreferrer" style="--brand:#F0B90B">YZi Labs <span style="opacity:.55;font-weight:400">(formerly Binance Labs)</span></a></li><li><a href="https://www.okx.com" target="_blank" rel="noopener noreferrer">OKX Ventures</a></li><li><a href="https://www.sequoiacap.com" target="_blank" rel="noopener noreferrer">Sequoia</a></li><li><a href="https://dfg.group" target="_blank" rel="noopener noreferrer">DFG</a></li><li><a href="https://ventures.tcg.co" target="_blank" rel="noopener noreferrer">TCG Group</a></li><li><a href="https://mechanism.capital" target="_blank" rel="noopener noreferrer">Mechanism Capital</a></li><li><a href="https://www.dragonfly.xyz" target="_blank" rel="noopener noreferrer">Dragonfly Capital</a></li>
     </ul>
   </section>
 
@@ -175,6 +181,16 @@
       <div>
         <a class="cta" href="https://www.linkedin.com/in/nathanpearsonsmith/" target="_blank" rel="noopener noreferrer">Founder on LinkedIn &rarr;</a>
       </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Team</h2>
+    <div class="team">
+      <div class="member"><img src="team-nathan.jpg" alt="Nathan Pearson-Smith" width="112" height="112" loading="lazy"><h3>Nathan Pearson-Smith</h3><p>Founder &amp; Managing Director</p></div>
+      <div class="member"><img src="team-robert.jpg" alt="Robert Burr" width="112" height="112" loading="lazy"><h3>Robert Burr</h3><p>Investment Committee Member</p></div>
+      <div class="member"><img src="team-dan.jpg" alt="Dan McKenna" width="112" height="112" loading="lazy"><h3>Dan McKenna</h3><p>Investment Committee Member &amp; Portfolio Manager</p></div>
+      <div class="member"><img src="team-ali.jpg" alt="Ali Datoo" width="112" height="112" loading="lazy"><h3>Ali Datoo</h3><p>Research Analyst</p></div>
     </div>
   </section>
 
