@@ -70,6 +70,11 @@
 
   .names { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px; padding: 0; list-style: none; }
   .names li { font-size: 13px; font-weight: 500; border: 1px solid var(--line); border-radius: 100px; padding: 8px 16px; background: var(--panel); }
+  .names li { padding: 0; }
+  .names li > a, .names li > span { display: block; padding: 8px 16px; color: inherit; text-decoration: none; border-radius: 100px; transition: color .2s, background .2s, box-shadow .2s; }
+  .names li:has(> a) { transition: border-color .2s; }
+  .names li:has(> a:hover), .names li:has(> a:focus-visible) { border-color: var(--brand, var(--accent)); }
+  .names li > a:hover, .names li > a:focus-visible { color: var(--brand, var(--accent)); box-shadow: 0 0 0 1px var(--brand, var(--accent)) inset; outline: none; }
   .sub { font-size: 14px; color: var(--dim); margin: 0 0 12px; }
 
   .founder { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 4px; padding: 44px; }
@@ -147,15 +152,15 @@
   <section>
     <h2>Selected portfolio</h2>
     <ul class="names">
-      <li>Crypto.com</li><li>Polkastarter</li><li>BENQI</li><li>Qredo</li><li>Arbitrum</li><li>Jupiter</li><li>Celo</li><li>Litentry</li><li>Equalizer</li><li>ZeroSwap</li><li>Farcana</li><li>Treasure</li><li>Numbers Protocol</li>
+      <li><a href="https://crypto.com" target="_blank" rel="noopener noreferrer" style="--brand:#1199FA">Crypto.com</a></li><li><a href="https://polkastarter.com" target="_blank" rel="noopener noreferrer" style="--brand:#FF2D8A">Polkastarter</a></li><li><a href="https://benqi.fi" target="_blank" rel="noopener noreferrer" style="--brand:#1FB6FF">BENQI</a></li><li><a href="https://www.qredo.com" target="_blank" rel="noopener noreferrer">Qredo</a></li><li><a href="https://arbitrum.io" target="_blank" rel="noopener noreferrer" style="--brand:#28A0F0">Arbitrum</a></li><li><a href="https://jup.ag" target="_blank" rel="noopener noreferrer" style="--brand:#C7F284">Jupiter</a></li><li><a href="https://celo.org" target="_blank" rel="noopener noreferrer" style="--brand:#FCFF52">Celo</a></li><li><a href="https://www.litentry.com" target="_blank" rel="noopener noreferrer">Litentry</a></li><li><a href="https://equalizer.finance" target="_blank" rel="noopener noreferrer">Equalizer</a></li><li><a href="https://zeroswap.io" target="_blank" rel="noopener noreferrer">ZeroSwap</a></li><li><a href="https://farcana.com" target="_blank" rel="noopener noreferrer">Farcana</a></li><li><a href="https://treasure.lol" target="_blank" rel="noopener noreferrer">Treasure</a></li><li><a href="https://numbersprotocol.io" target="_blank" rel="noopener noreferrer">Numbers Protocol</a></li>
     </ul>
     <p class="sub">Also backed</p>
     <ul class="names">
-      <li>Polygon</li><li>Radix</li><li>Aleph.im</li><li>Hypersign</li><li>Meter</li><li>Sigmadex</li><li>Galaxy Fight Club</li><li>Bullieverse</li><li>Ethermon</li><li>Spark World</li><li>Hashtag</li><li>CoinBurp</li><li>Memoverse</li>
+      <li><a href="https://polygon.technology" target="_blank" rel="noopener noreferrer" style="--brand:#9A5CFF">Polygon</a></li><li><a href="https://www.radixdlt.com" target="_blank" rel="noopener noreferrer" style="--brand:#00C389">Radix</a></li><li><a href="https://aleph.im" target="_blank" rel="noopener noreferrer" style="--brand:#3D7BFF">Aleph.im</a></li><li><a href="https://hypersign.id" target="_blank" rel="noopener noreferrer">Hypersign</a></li><li><a href="https://www.meter.io" target="_blank" rel="noopener noreferrer">Meter</a></li><li><a href="https://www.sigmadex.org" target="_blank" rel="noopener noreferrer">Sigmadex</a></li><li><a href="https://galaxyfightclub.com" target="_blank" rel="noopener noreferrer">Galaxy Fight Club</a></li><li><a href="https://bullieverse.com" target="_blank" rel="noopener noreferrer">Bullieverse</a></li><li><span>Ethermon</span></li><li><span>Spark World</span></li><li><span>Hashtag</span></li><li><span>CoinBurp</span></li><li><span>Memoverse</span></li>
     </ul>
     <p class="sub">Co-invested alongside</p>
     <ul class="names">
-      <li>Animoca Brands</li><li>Binance Ventures</li><li>OKX Ventures</li><li>Sequoia</li><li>DFG</li><li>TCG Group</li><li>Mechanism Capital</li><li>Dragonfly Capital</li>
+      <li><a href="https://www.animocabrands.com" target="_blank" rel="noopener noreferrer">Animoca Brands</a></li><li><a href="https://www.binance.com" target="_blank" rel="noopener noreferrer" style="--brand:#F0B90B">Binance Ventures</a></li><li><a href="https://www.okx.com" target="_blank" rel="noopener noreferrer">OKX Ventures</a></li><li><a href="https://www.sequoiacap.com" target="_blank" rel="noopener noreferrer">Sequoia</a></li><li><a href="https://dfg.group" target="_blank" rel="noopener noreferrer">DFG</a></li><li><span>TCG Group</span></li><li><a href="https://mechanism.capital" target="_blank" rel="noopener noreferrer">Mechanism Capital</a></li><li><a href="https://www.dragonfly.xyz" target="_blank" rel="noopener noreferrer">Dragonfly Capital</a></li>
     </ul>
   </section>
 
